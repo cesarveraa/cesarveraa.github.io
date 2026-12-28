@@ -1,0 +1,193 @@
+@font-face {
+  font-family: Anybody;
+  src: url(letras/anybody.woff2) format("woff2");
+  font-weight: 600 900;
+  font-stretch: 50% 150%;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url(letras/atkinsonhyperlegiblenext.woff2) format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  --tinta: #0b2545;
+  --apagado: #4a6078;
+  --linea: #cbd8e3;
+  --cielo: #dcebf5;
+  --vidrio: #17364f;
+  --amarillo: #ffd21f;
+  --rosado: #ff7fb0;
+  --naranja: #ff9433;
+  --celeste: #58c8f5;
+  --verde: #6fdc5f;
+  --blanco: #ffffff;
+  --rojo: #c8201a;
+}
+
+*, ::before, ::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+body {
+  margin: 0;
+  color: var(--tinta);
+  background: #fff;
+  font: 400 1.0625rem/1.6 "Atkinson Hyperlegible Next", system-ui, sans-serif;
+}
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+img { display: block; width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; border-radius: 4px; }
+
+.ancho { width: min(100% - 2.5rem, 74rem); margin-inline: auto; }
+.saltar { position: absolute; left: -99rem; z-index: 2; padding: .75rem 1rem; background: #fff; }
+.saltar:focus { left: 1rem; top: 1rem; }
+h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.2; letter-spacing: -.01em; }
+.intro { max-width: 38rem; margin-top: .75rem; font-size: 1.15rem; color: var(--apagado); }
+.intro a { color: var(--tinta); }
+.anio { color: var(--apagado); }
+
+.acciones { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; }
+.acciones a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
+.acciones .boton {
+  padding: 0 1.25rem;
+  color: #fff;
+  background: var(--tinta);
+  border-radius: 6px;
+  text-decoration: none;
+}
+.acciones .boton:hover { background: #17406f; }
+
+/* Portada: el frente de un minibús */
+.portada { background: var(--cielo); }
+.barra { display: flex; justify-content: space-between; gap: 1.5rem; padding-block: 1rem; }
+.barra ul { display: flex; flex-wrap: wrap; gap: 0 1.75rem; }
+.barra a { display: inline-block; padding-block: .6rem; text-decoration: none; }
+.barra a:hover { text-decoration: underline; }
+.presentacion {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 1.5rem 4rem;
+  align-items: end;
+  padding-block: clamp(1.5rem, 4vw, 3rem);
+}
+.presentacion h1 { font-size: clamp(2.2rem, 5vw, 3.7rem); line-height: 1.05; letter-spacing: -.025em; text-wrap: balance; }
+.presentacion p { font-size: 1.15rem; }
+.presentacion .acciones { margin-top: 1rem; }
+
+.parabrisas {
+  padding: clamp(1.25rem, 4vw, 3.25rem) clamp(1rem, 5vw, 4rem) clamp(1rem, 2.5vw, 2rem);
+  background: var(--vidrio);
+  border: solid #fff;
+  border-width: 10px 10px 0;
+  border-radius: clamp(2rem, 7vw, 6rem) clamp(2rem, 7vw, 6rem) 0 0;
+}
+.parabrisas ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(.6rem, 1.4vw, 1.1rem); }
+.parabrisas a { display: block; text-decoration: none; border-radius: 6px; transition: transform .18s; }
+.parabrisas a:hover, .parabrisas a:focus-visible { transform: translateY(-5px) rotate(-.6deg); }
+.parabrisas a:focus-visible { outline-color: #fff; }
+
+.letrero {
+  display: block;
+  container-type: inline-size;
+  padding: .55rem 0 .6rem;
+  overflow: hidden;
+  text-align: center;
+  color: var(--tinta);
+  border-radius: 6px;
+}
+.letrero-amarillo { background: var(--amarillo); }
+.letrero-rosado { background: var(--rosado); }
+.letrero-naranja { background: var(--naranja); }
+.letrero-celeste { background: var(--celeste); }
+.letrero-verde { background: var(--verde); }
+.letrero-blanco { background: var(--blanco); color: var(--rojo); }
+.letrero-nombre {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 19cqw;
+  font-family: Anybody, "Arial Narrow", sans-serif;
+  line-height: 1;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.letrero-destino { display: block; padding-inline: .5rem; font-size: clamp(.875rem, 4cqw, 1.15rem); font-weight: 600; line-height: 1.3; letter-spacing: 0; }
+
+/* Proyectos */
+#proyectos { padding-block: clamp(3rem, 7vw, 6rem); }
+.proyecto { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+.proyecto + .proyecto { margin-top: clamp(3.5rem, 8vw, 6.5rem); }
+.proyecto > img { border-radius: 6px; border: 1px solid var(--linea); }
+.proyecto-texto > * + * { margin-top: 1rem; }
+.proyecto .letrero { max-width: 26rem; }
+.proyecto .letrero-blanco { box-shadow: inset 0 0 0 2px var(--rojo); }
+.premio { font-weight: 700; }
+.con { color: var(--apagado); }
+
+/* Recorrido: tres paradas de la misma línea */
+.recorrido { padding-block: clamp(3rem, 6vw, 5rem); background: var(--amarillo); }
+.recorrido .intro, .recorrido .anio { color: var(--tinta); }
+.recorrido ol { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 2.75rem; }
+.recorrido li { position: relative; padding: 2.5rem 2rem 0 0; }
+.recorrido li::before { content: ""; position: absolute; top: 8px; left: 0; right: 0; height: 6px; background: var(--tinta); }
+.recorrido li:first-child::before { left: 11px; }
+.recorrido li:last-child::before { right: auto; width: 11px; }
+.recorrido li::after { content: ""; position: absolute; top: 0; left: 0; width: 22px; height: 22px; background: #fff; border: 5px solid var(--tinta); border-radius: 50%; }
+.recorrido h3 { font-size: 1.4rem; line-height: 1.2; }
+.recorrido .anio { margin-bottom: .5rem; }
+
+/* Demos */
+#demos { padding-block: clamp(3rem, 7vw, 6rem); }
+.demos { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 2.25rem 1.75rem; margin-top: 2.25rem; }
+.demos a { display: block; text-decoration: none; }
+.demos img { margin-bottom: .75rem; border: 1px solid var(--linea); border-radius: 4px; }
+.demos strong { display: block; font-size: 1.1rem; }
+.demos a:hover strong { text-decoration: underline; }
+.demos span { display: block; line-height: 1.45; color: var(--apagado); }
+
+/* Experiencia, premios y tecnologías */
+.datos { display: grid; grid-template-columns: 1.35fr 1fr; gap: 3rem clamp(2rem, 6vw, 5rem); padding-block: clamp(3rem, 6vw, 5rem); border-top: 1px solid var(--linea); }
+.datos dl { margin-top: 1.5rem; }
+.datos dl > div + div { margin-top: 1.35rem; }
+.datos dt { font-weight: 700; line-height: 1.4; }
+.datos dl + h2 { margin-top: 3rem; }
+
+footer { padding-block: clamp(3rem, 6vw, 5rem) 2rem; background: var(--cielo); }
+footer .acciones { margin-top: .75rem; }
+.pie { margin-top: 3rem; font-size: 1rem; color: var(--apagado); }
+.perdida { padding-block: 20vh; }
+.perdida .acciones { margin-top: 1.5rem; }
+
+@media (max-width: 52rem) {
+  .presentacion, .proyecto, .datos { grid-template-columns: 1fr; }
+  .recorrido ol { grid-template-columns: 1fr; }
+  .recorrido li { padding: 0 0 2.25rem 2.75rem; }
+  .recorrido li::before, .recorrido li:first-child::before { top: 0; bottom: 0; left: 8px; right: auto; width: 6px; height: auto; }
+  .recorrido li:first-child::before { top: 11px; }
+  .recorrido li:last-child { padding-bottom: 0; }
+  .recorrido li:last-child::before { width: 6px; height: 11px; bottom: auto; }
+}
+@media (max-width: 36rem) {
+  .barra ul { gap: 0 1.1rem; }
+  /* El botón de correo ya está a la vista justo debajo */
+  .barra li:last-child { display: none; }
+  .parabrisas { width: calc(100% - 1rem); border-width: 7px 7px 0; }
+  .parabrisas ul { grid-template-columns: 1fr; }
+  .demos { grid-template-columns: 1fr 1fr; gap: 1.75rem 1rem; }
+  .demos span { font-size: 1rem; }
+}
+
+/* Al cargar, los letreros se van poniendo contra el vidrio */
+@media (prefers-reduced-motion: no-preference) {
+  .parabrisas li { animation: poner .4s cubic-bezier(.2, .9, .3, 1.15) backwards; animation-delay: calc(.12s + var(--turno) * .09s); }
+  @keyframes poner { from { opacity: 0; transform: translateY(2.5rem) rotate(-3deg); } }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .parabrisas a { transition: none; }
+}

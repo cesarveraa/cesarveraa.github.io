@@ -1,0 +1,159 @@
+{% macro letrero(p, etiqueta='span') %}
+<{{ etiqueta }} class="letrero letrero-{{ p.color }}">
+  <span class="letrero-nombre" style="font-size:{{ p.letrero.tamano }}cqw;font-variation-settings:'wdth' {{ p.letrero.estirado }},'wght' 850">{{ p.nombre }}</span>
+  <span class="letrero-destino">{{ p.destino[idioma] }}</span>
+</{{ etiqueta }}>
+{% endmacro %}
+<!doctype html>
+<html lang="{{ idioma }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ titulo[idioma] }}</title>
+  <meta name="description" content="{{ resumen[idioma] }}">
+  <meta name="theme-color" content="#0b2545">
+  <link rel="canonical" href="{{ url }}/{{ ruta }}">
+  <link rel="alternate" hreflang="es" href="{{ url }}/">
+  <link rel="alternate" hreflang="en" href="{{ url }}/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ titulo[idioma] }}">
+  <meta property="og:description" content="{{ resumen[idioma] }}">
+  <meta property="og:url" content="{{ url }}/{{ ruta }}">
+  <meta property="og:image" content="{{ url }}/img/portada.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="{{ base }}img/icono.svg" type="image/svg+xml">
+  <link rel="preload" href="{{ base }}letras/anybody.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ base }}estilo.css">
+</head>
+<body>
+<a class="saltar" href="#proyectos">{{ textos.saltar[idioma] }}</a>
+
+<header class="portada">
+  <nav class="barra ancho" aria-label="{{ 'Principal' if idioma == 'es' else 'Main' }}">
+    <ul>
+      {% for id, nombre in menu.items() %}
+      <li><a href="#{{ id }}">{{ nombre[idioma] }}</a></li>
+      {% endfor %}
+    </ul>
+    <a href="{{ otra }}" lang="{{ 'en' if idioma == 'es' else 'es' }}" hreflang="{{ 'en' if idioma == 'es' else 'es' }}">{{ textos.otro_idioma[idioma] }}</a>
+  </nav>
+  <div class="presentacion ancho">
+    <h1>{{ titulo[idioma] }}</h1>
+    <div>
+      <p>{{ resumen[idioma] }}</p>
+      <p class="acciones">
+        <a class="boton" href="mailto:{{ enlaces.correo }}">{{ textos.escribir[idioma] }}</a>
+        <a href="{{ enlaces.linkedin }}">LinkedIn</a>
+        <a href="{{ enlaces.github }}">GitHub</a>
+      </p>
+    </div>
+  </div>
+  <nav class="parabrisas ancho" aria-label="{{ textos.letreros[idioma] }}">
+    <ul>
+      {% for p in proyectos %}
+      <li style="--turno:{{ loop.index0 }}"><a href="#{{ p.id }}">{{ letrero(p) }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section id="proyectos" class="ancho" aria-label="{{ menu.proyectos[idioma] }}">
+    {% for p in proyectos %}
+    <article class="proyecto" id="{{ p.id }}">
+      <img src="{{ base }}img/{{ p.imagen }}" alt="{{ p.alt[idioma] }}" width="1440" height="900" loading="lazy">
+      <div class="proyecto-texto">
+        {{ letrero(p, 'h2') }}
+        {% if p.premio is defined %}
+        <p class="premio">{{ p.premio[idioma] }}</p>
+        {% endif %}
+        <p>{{ p.que[idioma] }}</p>
+        <p><strong>{{ textos.mi_parte[idioma] }}.</strong> {{ p.parte[idioma] }}</p>
+        <p class="con"><strong>{{ textos.tecnologias[idioma] }}</strong> {{ p.con | join(', ') }}.</p>
+        <p class="acciones">
+          {% for e in p.enlaces %}
+          <a {% if loop.first %}class="boton" {% endif %}href="{{ e.a }}">{{ e[idioma] }}</a>
+          {% endfor %}
+        </p>
+      </div>
+    </article>
+    {% endfor %}
+  </section>
+
+  <section class="recorrido">
+    <div class="ancho">
+      <h2>{{ recorrido.titulo[idioma] }}</h2>
+      <p class="intro">{{ recorrido.intro[idioma] }}</p>
+      <ol>
+        {% for r in recorrido.paradas %}
+        <li>
+          <h3><a href="{{ r.a }}">{{ r.nombre }}</a></h3>
+          <p class="anio">{{ r.anio }}{% if r.anio_fin is defined %} {{ 'a' if idioma == 'es' else 'to' }} {{ r.anio_fin[idioma] }}{% endif %}</p>
+          <p>{{ r[idioma] }}</p>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </section>
+
+  <section id="demos" class="ancho">
+    <h2>{{ textos.demos_titulo[idioma] }}</h2>
+    <p class="intro">{{ textos.demos_nota[idioma] }}</p>
+    <ul class="demos">
+      {% for d in demos %}
+      <li><a href="{{ d.a }}">
+        <img src="{{ base }}img/{{ d.imagen }}" alt="" width="640" height="400" loading="lazy">
+        <strong>{{ d.nombre }}</strong>
+        <span>{{ d[idioma] }}</span>
+      </a></li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section id="experiencia" class="ancho datos">
+    <div>
+      <h2>{{ textos.experiencia_titulo[idioma] }}</h2>
+      <dl>
+        {% for e in experiencia %}
+        <div>
+          <dt>{{ e.que[idioma] }}</dt>
+          <dd class="anio">{{ e.cuando[idioma] }}</dd>
+          <dd>{{ e.detalle[idioma] }}</dd>
+        </div>
+        {% endfor %}
+      </dl>
+    </div>
+    <div>
+      <h2>{{ textos.premios_titulo[idioma] }}</h2>
+      <dl>
+        {% for p in proyectos if p.premio is defined %}
+        <div>
+          <dt>{{ p.premio[idioma] }}</dt>
+          <dd><a href="#{{ p.id }}">{{ p.nombre }}</a></dd>
+        </div>
+        {% endfor %}
+      </dl>
+      <h2>{{ textos.uso_titulo[idioma] }}</h2>
+      <dl>
+        {% for u in uso %}
+        <div>
+          <dt>{{ u[idioma] }}</dt>
+          <dd>{{ u.con }}</dd>
+        </div>
+        {% endfor %}
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer id="contacto">
+  <div class="ancho">
+    <h2>{{ textos.contacto_titulo[idioma] }}</h2>
+    {% set partes = textos.contacto_nota[idioma].split('{correo}') %}
+    <p class="intro">{{ partes[0] }}<a href="mailto:{{ enlaces.correo }}">{{ enlaces.correo }}</a>{{ partes[1] }}</p>
+    <p class="acciones"><a href="{{ enlaces.linkedin }}">LinkedIn</a> <a href="{{ enlaces.github }}">GitHub</a></p>
+    <p class="pie">© {{ anio }} Cesar Vera. {{ textos.pie[idioma] }}</p>
+  </div>
+</footer>
+</body>
+</html>

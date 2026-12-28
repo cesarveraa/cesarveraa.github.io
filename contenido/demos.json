@@ -1,0 +1,17 @@
+[
+  {"nombre": "True Audit", "a": "https://cesarveraa.github.io/true-audit/", "imagen": "demo-true-audit.webp", "es": "Dibuja una auditoría de sistemas y descarga su informe", "en": "Draw a systems audit and download its report"},
+  {"nombre": "Husmow", "a": "https://cesarveraa.github.io/husmow/", "imagen": "demo-husmow.webp", "es": "Mascotas perdidas, con carteles y mapa", "en": "Lost pets, with posters and a map"},
+  {"nombre": "Alerto", "a": "https://cesarveraa.github.io/alerto/", "imagen": "demo-alerto.webp", "es": "Avisos entre vecinos que vencen solos", "en": "Neighbour alerts that expire on their own"},
+  {"nombre": "NeuroCheck", "a": "https://cesarveraa.github.io/neurocheck-compassionate-care/", "imagen": "demo-neurocheck-compassionate-care.webp", "es": "Prueba corta de memoria y atención, en español y aymara", "en": "Short memory and attention test, in Spanish and Aymara"},
+  {"nombre": "Dpelículas", "a": "https://cesarveraa.github.io/IS_Dpelicula/", "imagen": "demo-is-dpelicula.webp", "es": "Un cine: cartelera, butacas y tickets", "en": "A cinema: listings, seats and tickets"},
+  {"nombre": "VectorAI", "a": "https://cesarveraa.github.io/vectorai/", "imagen": "demo-vectorai.webp", "es": "Control de asistencia por rostro", "en": "Attendance by face recognition"},
+  {"nombre": "Travel Booking", "a": "https://cesarveraa.github.io/travel-booking/", "imagen": "demo-travel-booking.webp", "es": "Vuelo, hotel y auto en un solo viaje", "en": "Flight, hotel and car in a single trip"},
+  {"nombre": "Operaciones", "a": "https://cesarveraa.github.io/operaciones/", "imagen": "demo-operaciones.webp", "es": "Análisis ABC y plan de producción", "en": "ABC analysis and production planning"},
+  {"nombre": "Seguridad perimetral", "a": "https://cesarveraa.github.io/seguridad-modulo-15/", "imagen": "demo-seguridad-modulo-15.webp", "es": "Riesgo de una oficina según lo que la rodea", "en": "An office’s risk based on what surrounds it"},
+  {"nombre": "Psicopedagogía", "a": "https://cesarveraa.github.io/psicopedagogia/", "imagen": "demo-psicopedagogia.webp", "es": "Página de una carrera, con armador de horarios", "en": "A degree’s website, with a timetable builder"},
+  {"nombre": "Ventila", "a": "https://cesarveraa.github.io/ventila/", "imagen": "demo-ventila.webp", "es": "El aire de una casa, medido con ESP32", "en": "A home’s air, measured with an ESP32"},
+  {"nombre": "TaskMaker", "a": "https://cesarveraa.github.io/TaskMaker/", "imagen": "demo-taskmaker.webp", "es": "Tareas con categorías y gráficos de avance", "en": "Tasks with categories and progress charts"},
+  {"nombre": "Nodo.js", "a": "https://cesarveraa.github.io/ADA_project/", "imagen": "demo-ada-project.webp", "es": "Dijkstra, Kruskal y más, paso a paso", "en": "Dijkstra, Kruskal and more, step by step"},
+  {"nombre": "Graph-Maker", "a": "https://cesarveraa.github.io/Grafos_DM/", "imagen": "demo-grafos-dm.webp", "es": "Dibuja un grafo y resuelve el transporte", "en": "Draw a graph and solve the transport problem"},
+  {"nombre": "Rompecabezas", "a": "https://cesarveraa.github.io/rompecabezas/", "imagen": "demo-rompecabezas.webp", "es": "Juega contra la máquina o pide la solución", "en": "Play the computer or ask for the solution"}
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "bolmi", "nombre": "Bolmi", "color": "amarillo", "imagen": "bolmi.webp",
+    "destino": {"es": "Pagar el pasaje sin internet", "en": "Paying the fare offline"},
+    "que": {
+      "es": "Transporte público de La Paz y El Alto. En la primera versión, el pasajero pagaba el minibús desde su teléfono por Bluetooth, sin conexión: el pago va firmado, el teléfono del conductor lo comprueba y todo se sincroniza cuando vuelve la señal. Ahora trabajamos en nuevas apps, centradas en las rutas.",
+      "en": "Public transport in La Paz and El Alto. In the first version, passengers paid the minibus from their phone over Bluetooth, with no connection: each payment is signed, the driver's phone checks it, and everything syncs once the signal is back. We are now working on new apps focused on routes."
+    },
+    "parte": {
+      "es": "Trabajo en Bolmi desde octubre de 2025: el backend, con Django y GraphQL, y las apps, con React Native. El repositorio público contiene el backend de la primera versión.",
+      "en": "I have worked at Bolmi since October 2025: the backend, with Django and GraphQL, and the apps, with React Native. The public repository holds the backend of the first version."
+    },
+    "con": ["Python", "FastAPI", "Django", "GraphQL", "PostgreSQL", "React Native"],
+    "enlaces": [
+      {"a": "https://www.bolmi.app", "es": "Visitar bolmi.app", "en": "Visit bolmi.app"},
+      {"a": "https://play.google.com/store/apps/details?id=app.bolmi.conductor", "es": "App del conductor", "en": "Driver app"},
+      {"a": "https://github.com/cesarveraa/bolmi", "es": "Ver el código", "en": "View the code"}
+    ],
+    "alt": {"es": "Tres pantallas de la primera versión de Bolmi: cobro del conductor, pago del pasajero e historial", "en": "Three screens from the first version of Bolmi: driver collecting, passenger paying, and history"}
+  },
+  {
+    "id": "chaskiroute", "nombre": "ChaskiRoute", "color": "rosado", "imagen": "chaskiroute.webp",
+    "destino": {"es": "Cómo llegar en minibús y teleférico", "en": "Getting around by minibus and cable car"},
+    "que": {
+      "es": "Marcas dos puntos en el mapa y propone cómo llegar combinando minibús, PumaKatari, teleférico y caminata, con hasta tres transbordos. Muestra varias opciones, con el tiempo, el precio y el CO₂ estimados.",
+      "en": "Pick two points on the map and it suggests how to get there by combining minibus, PumaKatari bus, cable car and walking, with up to three transfers. It shows several options with estimated time, price and CO₂."
+    },
+    "parte": {
+      "es": "La versión de 2025 la hice con Andrea Fernández Laffertt. En 2026 la reescribí: una sola API en lugar de cuatro, y un buscador basado en RAPTOR, un algoritmo pensado para transporte público.",
+      "en": "I built the 2025 version with Andrea Fernández Laffertt. In 2026 I rewrote it: one API instead of four, and a search based on RAPTOR, an algorithm designed for public transport."
+    },
+    "premio": {"es": "3.er lugar, Premio Nacional a la Innovación Tecnológica (ADSIB, 2025)", "en": "3rd place, National Technology Innovation Award (ADSIB, 2025)"},
+    "con": ["Python", "FastAPI", "Next.js", "OpenStreetMap"],
+    "enlaces": [{"a": "https://github.com/cesarveraa/chaskiroute", "es": "Ver el código", "en": "View the code"}],
+    "alt": {"es": "ChaskiRoute con un viaje de 24 minutos que combina dos líneas de teleférico", "en": "ChaskiRoute showing a 24-minute trip that combines two cable car lines"}
+  },
+  {
+    "id": "ezto", "nombre": "EzTo", "color": "naranja", "imagen": "ezto.webp",
+    "destino": {"es": "Un gimnasio entero, con tarjeta NFC", "en": "A whole gym, with an NFC card"},
+    "que": {
+      "es": "Miembros, planes, clases, pagos, tienda y la puerta. El miembro entra acercando una tarjeta al teléfono de recepción, y con la misma tarjeta paga lo que compra. Tiene app de Android, panel web y cuatro servicios.",
+      "en": "Members, plans, classes, payments, shop and the front door. Members walk in by tapping a card on the reception phone, and pay for what they buy with the same card. It has an Android app, a web dashboard and four services."
+    },
+    "parte": {
+      "es": "Nació en 2025 en la universidad, en equipo, y ahí me tocaron la tienda, el inventario, las compras y los proveedores. En 2026 escribí de nuevo los servicios para que funcione completo en una sola computadora.",
+      "en": "It started in 2025 as a university team project, where I handled the shop, inventory, purchasing and suppliers. In 2026 I rewrote the services so the whole system runs on a single computer."
+    },
+    "con": ["Python", "FastAPI", "PostgreSQL", "Next.js", "Flutter", "Docker"],
+    "enlaces": [
+      {"a": "https://cesarveraa.github.io/ezto/login/", "es": "Probar la demo", "en": "Try the demo"},
+      {"a": "https://github.com/cesarveraa/ezto", "es": "Ver el código", "en": "View the code"}
+    ],
+    "alt": {"es": "Panel de EzTo con miembros activos, ingresos, visitas por día y accesos recientes", "en": "EzTo dashboard with active members, income, visits per day and recent check-ins"}
+  },
+  {
+    "id": "alianza", "nombre": "Alianza", "color": "blanco", "imagen": "alianza.webp",
+    "destino": {"es": "Gastos, pagos y contabilidad de obra", "en": "Expenses, payments and accounting"},
+    "que": {
+      "es": "Para proyectos en los que varias empresas se juntan. Alguien pide un gasto, otro lo aprueba, se paga y queda asentado en los libros: comprobantes de partida doble, libro diario, mayor y balance, con siete reportes en PDF y Excel.",
+      "en": "For projects run by several companies together. Someone requests an expense, someone else approves it, it gets paid and lands in the books: double-entry vouchers, journal, ledger and balance sheet, with seven reports in PDF and Excel."
+    },
+    "parte": {
+      "es": "Hice la base de datos, la API y la aplicación web. El nombre y los datos son ficticios.",
+      "en": "I built the database, the API and the web app. The name and data are fictional."
+    },
+    "con": ["Python", "FastAPI", "PostgreSQL", "React", "TypeScript"],
+    "enlaces": [{"a": "https://github.com/cesarveraa/alianza", "es": "Ver el código", "en": "View the code"}],
+    "alt": {"es": "Tablero de solicitudes de gasto, de borrador a cerrado", "en": "Board of expense requests, from draft to closed"}
+  },
+  {
+    "id": "anpr", "nombre": "ANPR Bolivia", "color": "celeste", "imagen": "anpr.webp",
+    "destino": {"es": "Leer placas y saber cuándo dudar", "en": "Reading plates, and knowing when to doubt"},
+    "que": {
+      "es": "Encuentra las placas de una foto, las lee e indica si la lectura es segura o si debe revisarla una persona. Funciona en CPU y no envía las fotos a ningún servicio. En las fotos de día leyó exactas 136 de 142 placas que no había visto.",
+      "en": "It finds the licence plates in a photo, reads them, and says whether the reading is safe or a person should check it. It runs on CPU and sends no photos to any service. On daytime photos it read 136 of 142 unseen plates exactly."
+    },
+    "parte": {
+      "es": "Proyecto en equipo con Christian Mendoza, Jhulianna Tarqui y Andrea Fernández.",
+      "en": "Team project with Christian Mendoza, Jhulianna Tarqui and Andrea Fernández."
+    },
+    "premio": {"es": "Participación destacada, Premio Plurinacional de Ciencia, Tecnología e Innovación (2025)", "en": "Outstanding participation, Plurinational Science, Technology and Innovation Award (2025)"},
+    "con": ["Python", "PyTorch", "ONNX"],
+    "enlaces": [{"a": "https://github.com/cesarveraa/anpr-bolivia", "es": "Ver el código", "en": "View the code"}],
+    "alt": {"es": "Dibujo de una placa inventada, 1234 ABC, con la lectura encima", "en": "Drawing of a made-up plate, 1234 ABC, with the reading above it"}
+  },
+  {
+    "id": "greenfield", "nombre": "Greenfield Verdant", "color": "verde", "imagen": "greenfield.webp",
+    "destino": {"es": "Riesgos de una parcela, desde el satélite", "en": "A field's risks, seen from orbit"},
+    "que": {
+      "es": "App Android para agricultores: dibujas tu parcela en el mapa y estima sus riesgos de sequía, inundación e incendio con datos satelitales de la NASA. También sugiere cultivos y responde preguntas con un asistente. Es un prototipo de hackathon.",
+      "en": "Android app for farmers: draw your field on the map and it estimates its drought, flood and fire risks with NASA satellite data. It also suggests crops and answers questions through an assistant. It is a hackathon prototype."
+    },
+    "parte": {
+      "es": "Desarrollé la API de predicción y el asistente, y preparé la versión publicada. En equipo con Jhulianna Tarqui y Christian Mendoza.",
+      "en": "I built the prediction API and the assistant, and prepared the published version. Team project with Jhulianna Tarqui and Christian Mendoza."
+    },
+    "premio": {"es": "3.er lugar, Llama Impact Pan-LATAM (Lablab.ai y Meta, 2024)", "en": "3rd place, Llama Impact Pan-LATAM (Lablab.ai and Meta, 2024)"},
+    "con": ["Python", "scikit-learn", "FastAPI", "Flutter", "Llama"],
+    "enlaces": [{"a": "https://github.com/cesarveraa/greenfield-verdant", "es": "Ver el código", "en": "View the code"}],
+    "alt": {"es": "Tres pantallas de Greenfield Verdant: focos de calor, riesgos de un área y asistente", "en": "Three screens of Greenfield Verdant: heat spots, risks of an area and assistant"}
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "titulo": {"es": "Cesar Vera, ingeniero de sistemas en La Paz", "en": "Cesar Vera, systems engineer in La Paz"},
+  "resumen": {
+    "es": "Hago sistemas completos: la base de datos, el servidor y la aplicación web o móvil que los usa. Mi fuerte es el backend con Python.",
+    "en": "I build complete systems: the database, the server, and the web or mobile app on top of them. My strength is backend development with Python."
+  },
+  "menu": {
+    "proyectos": {"es": "Proyectos", "en": "Projects"},
+    "demos": {"es": "Demos", "en": "Demos"},
+    "experiencia": {"es": "Experiencia", "en": "Experience"},
+    "contacto": {"es": "Contacto", "en": "Contact"}
+  },
+  "textos": {
+    "saltar": {"es": "Ir al contenido", "en": "Skip to content"},
+    "otro_idioma": {"es": "English", "en": "Español"},
+    "escribir": {"es": "Escribirme", "en": "Email me"},
+    "letreros": {"es": "Elige un proyecto", "en": "Pick a project"},
+    "mi_parte": {"es": "Mi parte", "en": "My part"},
+    "tecnologias": {"es": "Hecho con", "en": "Built with"},
+    "demos_titulo": {"es": "Más proyectos, para probar en el navegador", "en": "More projects to try in your browser"},
+    "demos_nota": {"es": "No hay que instalar nada. Los datos son inventados y lo que cambies queda en tu equipo.", "en": "Nothing to install. The data is made up and your changes stay on your device. Most of them are in Spanish."},
+    "experiencia_titulo": {"es": "Experiencia y estudios", "en": "Experience and education"},
+    "premios_titulo": {"es": "Reconocimientos", "en": "Awards"},
+    "uso_titulo": {"es": "Con qué trabajo", "en": "What I work with"},
+    "contacto_titulo": {"es": "¿Tienes un proyecto o una vacante?", "en": "Have a project or an opening?"},
+    "contacto_nota": {"es": "Escríbeme a {correo}. Trabajo en La Paz y a distancia.", "en": "Write to me at {correo}. I work in La Paz and remotely."},
+    "pie": {"es": "Los letreros de la portada imitan los de los minibuses de La Paz.", "en": "The boards at the top are modelled on the destination signs of La Paz minibuses."},
+    "no_encontrada": {"es": "Esta página no existe", "en": "This page does not exist"},
+    "volver": {"es": "Ir al inicio", "en": "Go to the home page"}
+  },
+  "recorrido": {
+    "titulo": {"es": "Una idea, tres paradas", "en": "One idea, three stops"},
+    "intro": {
+      "es": "Los minibuses de La Paz llevan su destino en un letrero, pero quien no conoce la ruta no sabe cuál tomar. De ahí salieron tres proyectos.",
+      "en": "La Paz minibuses carry their destination on a board, but if you do not know the route, it is hard to tell which one to take. Three projects came out of that."
+    },
+    "paradas": [
+      {"anio": "2024", "nombre": "Ayi", "a": "https://github.com/cesarveraa/ayi",
+        "es": "Una app hecha en equipo para comparar cómo llegar: tiempo, precio y CO₂.", "en": "A team-built app to compare ways to get there: time, price and CO₂."},
+      {"anio": "2025", "nombre": "ChaskiRoute", "a": "#chaskiroute",
+        "es": "La versión web, con recorridos de verdad sobre el mapa. Ganó el tercer lugar en un premio nacional.", "en": "The web version, with real routes on the map. It won third place in a national award."},
+      {"anio": "2025", "anio_fin": {"es": "hoy", "en": "today"}, "nombre": "Bolmi", "a": "#bolmi",
+        "es": "La idea como empresa: primero el pago sin internet y ahora apps para moverse por la ciudad.", "en": "The idea as a company: first offline payments, and now apps for getting around the city."}
+    ]
+  },
+  "experiencia": [
+    {"cuando": {"es": "Desde octubre de 2025", "en": "Since October 2025"}, "que": {"es": "Desarrollador backend y móvil, Bolmi", "en": "Backend and mobile developer, Bolmi"},
+      "detalle": {"es": "Arquitectura del backend, las apps y el panel. Desde junio de 2026, a tiempo parcial.", "en": "Architecture of the backend, the apps and the dashboard. Part-time since June 2026."}},
+    {"cuando": {"es": "Desde 2023", "en": "Since 2023"}, "que": {"es": "Desarrollador independiente", "en": "Freelance developer"},
+      "detalle": {"es": "Sistemas de ventas, inventario, gastos y contabilidad para negocios.", "en": "Sales, inventory, expense and accounting systems for businesses."}},
+    {"cuando": {"es": "2024 a 2026", "en": "2024 to 2026"}, "que": {"es": "Vicepresidente, Sociedad Científica Estudiantil (SCE)", "en": "Vice president, Student Research Society (SCE)"},
+      "detalle": {"es": "Coordinación de proyectos de investigación y participación en ferias.", "en": "Coordinating research projects and taking part in fairs."}},
+    {"cuando": {"es": "2022 a 2026", "en": "2022 to 2026"}, "que": {"es": "Ingeniería de Sistemas, Universidad Católica Boliviana «San Pablo»", "en": "Systems Engineering, Universidad Católica Boliviana “San Pablo”"},
+      "detalle": {"es": "Titulado en noviembre de 2026, graduado por excelencia.", "en": "Degree awarded in November 2026, graduated with honours."}}
+  ],
+  "uso": [
+    {"es": "Servidor", "en": "Server", "con": "Python, Django, FastAPI, GraphQL"},
+    {"es": "Datos", "en": "Data", "con": "PostgreSQL, SQLite, Firebase"},
+    {"es": "Web y móvil", "en": "Web and mobile", "con": "React, Next.js, TypeScript, Flutter, React Native"},
+    {"es": "Inteligencia artificial", "en": "Artificial intelligence", "con": "PyTorch, scikit-learn, ONNX"},
+    {"es": "Pruebas y entrega", "en": "Testing and delivery", "con": "pytest, Docker, GitHub Actions"}
+  ],
+  "enlaces": {"correo": "cesar.vera.andrade@gmail.com", "linkedin": "https://www.linkedin.com/in/cesar-mateo-vera", "github": "https://github.com/cesarveraa"}
+}
