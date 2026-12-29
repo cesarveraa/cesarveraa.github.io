@@ -85,18 +85,21 @@
   },
   {
     "id": "greenfield", "nombre": "Greenfield Verdant", "color": "verde", "imagen": "greenfield.webp",
-    "destino": {"es": "Riesgos de una parcela, desde el satélite", "en": "A field's risks, seen from orbit"},
+    "destino": {"es": "Avisos y cuaderno para tu parcela", "en": "Alerts and a logbook for your field"},
     "que": {
-      "es": "App Android para agricultores: dibujas tu parcela en el mapa y estima sus riesgos de sequía, inundación e incendio con datos satelitales de la NASA. También sugiere cultivos y responde preguntas con un asistente. Es un prototipo de hackathon.",
-      "en": "Android app for farmers: draw your field on the map and it estimates its drought, flood and fire risks with NASA satellite data. It also suggests crops and answers questions through an assistant. It is a hackathon prototype."
+      "es": "App para agricultores: dibujas tu parcela caminando por sus esquinas y te avisa si viene helada, lluvia fuerte, sequía o fuego cerca. También es un cuaderno de siembras, gastos y ventas, trae una guía de plagas y funciona sin internet. Nació en una hackathon con modelos de predicción, que siguen en el repositorio.",
+      "en": "App for farmers: walk the corners of your field to draw it, and get alerts for frost, heavy rain, drought or nearby fire. It is also a logbook for sowing, expenses and sales, includes a pest guide, and works offline. It was born at a hackathon with prediction models, which are still in the repository."
     },
     "parte": {
-      "es": "Desarrollé la API de predicción y el asistente, y preparé la versión publicada. En equipo con Jhulianna Tarqui y Christian Mendoza.",
-      "en": "I built the prediction API and the assistant, and prepared the published version. Team project with Jhulianna Tarqui and Christian Mendoza."
+      "es": "En la hackathon desarrollé la API de predicción y el asistente, en equipo con Jhulianna Tarqui y Christian Mendoza. La app actual y su servidor los hice yo.",
+      "en": "At the hackathon I built the prediction API and the assistant, in a team with Jhulianna Tarqui and Christian Mendoza. I built the current app and its server."
     },
     "premio": {"es": "3.er lugar, Llama Impact Pan-LATAM (Lablab.ai y Meta, 2024)", "en": "3rd place, Llama Impact Pan-LATAM (Lablab.ai and Meta, 2024)"},
-    "con": ["Python", "scikit-learn", "FastAPI", "Flutter", "Llama"],
-    "enlaces": [{"a": "https://github.com/cesarveraa/greenfield-verdant", "es": "Ver el código", "en": "View the code"}],
-    "alt": {"es": "Tres pantallas de Greenfield Verdant: focos de calor, riesgos de un área y asistente", "en": "Three screens of Greenfield Verdant: heat spots, risks of an area and assistant"}
+    "con": ["Flutter", "Python", "FastAPI", "SQLite"],
+    "enlaces": [
+      {"a": "https://cesarveraa.github.io/greenfield-verdant/", "es": "Probar la muestra", "en": "Try the demo"},
+      {"a": "https://github.com/cesarveraa/greenfield-verdant", "es": "Ver el código", "en": "View the code"}
+    ],
+    "alt": {"es": "Tres pantallas de Greenfield Verdant: avisos de hoy, una parcela de papa y la ficha del tizón", "en": "Three screens of Greenfield Verdant: today's alerts, a potato field and the late blight page"}
   }
 ]
