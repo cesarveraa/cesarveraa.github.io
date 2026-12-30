@@ -22,6 +22,7 @@
   --rosado: #ff7fb0;
   --naranja: #ff9433;
   --celeste: #58c8f5;
+  --lila: #c0a3ff;
   --verde: #6fdc5f;
   --blanco: #ffffff;
   --rojo: #c8201a;
@@ -86,6 +87,7 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.2; letter-spacing: -.
   border-radius: clamp(2rem, 7vw, 6rem) clamp(2rem, 7vw, 6rem) 0 0;
 }
 .parabrisas ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(.6rem, 1.4vw, 1.1rem); }
+@media (min-width: 36.01rem) { .parabrisas li:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - .5rem); } }
 .parabrisas a { display: block; text-decoration: none; border-radius: 6px; transition: transform .18s; }
 .parabrisas a:hover, .parabrisas a:focus-visible { transform: translateY(-5px) rotate(-.6deg); }
 .parabrisas a:focus-visible { outline-color: #fff; }
@@ -103,6 +105,7 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.2; letter-spacing: -.
 .letrero-rosado { background: var(--rosado); }
 .letrero-naranja { background: var(--naranja); }
 .letrero-celeste { background: var(--celeste); }
+.letrero-lila { background: var(--lila); }
 .letrero-verde { background: var(--verde); }
 .letrero-blanco { background: var(--blanco); color: var(--rojo); }
 .letrero-nombre {

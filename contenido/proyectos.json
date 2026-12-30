@@ -35,6 +35,18 @@
     "alt": {"es": "ChaskiRoute con un viaje de 24 minutos que combina dos líneas de teleférico", "en": "ChaskiRoute showing a 24-minute trip that combines two cable car lines"}
   },
   {
+    "id": "neurolap",
+    "nombre": "Neurolap",
+    "color": "lila",
+    "imagen": "neurolap.webp",
+    "destino": {"es": "Evaluar la memoria de personas mayores", "en": "Memory assessment for older adults"},
+    "que": {"es": "Lleva a la web la Evaluación Diferencial de la Memoria (EDM), una batería boliviana de la Dra. Ninoska Ocampo Barba: guía la evaluación paso a paso y genera el informe en PDF. En tres pruebas, la IA analiza un dibujo, un video de las manos o un audio y sugiere un resultado; siempre decide quien evalúa. Está en desarrollo y todavía no tiene validación clínica.", "en": "It brings the Differential Memory Assessment (EDM), a Bolivian test battery by Dr. Ninoska Ocampo Barba, to the web: it guides the assessment step by step and produces a PDF report. In three of the tests, AI analyses a drawing, a video of the hands or an audio recording and suggests a result; the evaluator always decides. It is in development and has not been clinically validated yet."},
+    "parte": {"es": "Es un proyecto de equipo. Yo hice la versión que está en línea: los modelos de IA, su servidor y la web, a partir de una primera versión del equipo.", "en": "It is a team project. I built the version that is online: the AI models, their server and the website, starting from an earlier version by the team."},
+    "con": ["Python", "FastAPI", "scikit-learn", "PyTorch", "Next.js", "Docker"],
+    "enlaces": [{"a": "https://neurolap.org", "es": "Visitar neurolap.org", "en": "Visit neurolap.org"}],
+    "alt": {"es": "Portada de Neurolap, el portal de evaluación de la memoria", "en": "Neurolap home page, the memory assessment portal"}
+  },
+  {
     "id": "ezto", "nombre": "EzTo", "color": "naranja", "imagen": "ezto.webp",
     "destino": {"es": "Un gimnasio entero, con tarjeta NFC", "en": "A whole gym, with an NFC card"},
     "que": {

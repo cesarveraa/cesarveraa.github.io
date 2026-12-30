@@ -2,7 +2,7 @@
 
 [Verlo en línea](https://cesarveraa.github.io/) · [In English](https://cesarveraa.github.io/en/)
 
-![Portada del portafolio: seis letreros de minibús, uno por proyecto](estatico/img/portada.jpg)
+![Portada del portafolio: siete letreros de minibús, uno por proyecto](estatico/img/portada.jpg)
 
 Mi página personal, en español e inglés. La portada es el parabrisas de un minibús de La Paz: cada proyecto tiene su letrero de color, con el nombre estirado o angostado hasta llenar la tabla, como los pintan aquí.
 
@@ -25,7 +25,7 @@ Queda en <http://localhost:8000>. Las pruebas se corren con `.venv/bin/pytest`.
 
 | Archivo | Qué tiene |
 | --- | --- |
-| `contenido/proyectos.json` | Los seis proyectos de los letreros |
+| `contenido/proyectos.json` | Los siete proyectos de los letreros |
 | `contenido/demos.json` | Los proyectos que se prueban en el navegador |
 | `contenido/pagina.json` | Presentación, experiencia, tecnologías y contacto |
 
