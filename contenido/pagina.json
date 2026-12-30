@@ -46,6 +46,8 @@
   "experiencia": [
     {"cuando": {"es": "Desde octubre de 2025", "en": "Since October 2025"}, "que": {"es": "Desarrollador backend y móvil, Bolmi", "en": "Backend and mobile developer, Bolmi"},
       "detalle": {"es": "Arquitectura del backend, las apps y el panel. Desde junio de 2026, a tiempo parcial.", "en": "Architecture of the backend, the apps and the dashboard. Part-time since June 2026."}},
+    {"cuando": {"es": "Junio a noviembre de 2026", "en": "June to November 2026"}, "que": {"es": "Desarrollador backend junior, consultoría para la Escuela de Jueces del Estado", "en": "Junior backend developer, consultancy for Bolivia's State School of Judges"},
+      "detalle": {"es": "Sistema de selección de postulantes, con Django, GraphQL y PostgreSQL, en equipo.", "en": "Applicant selection system, with Django, GraphQL and PostgreSQL, as part of a team."}},
     {"cuando": {"es": "Desde 2023", "en": "Since 2023"}, "que": {"es": "Desarrollador independiente", "en": "Freelance developer"},
       "detalle": {"es": "Sistemas de ventas, inventario, gastos y contabilidad para negocios.", "en": "Sales, inventory, expense and accounting systems for businesses."}},
     {"cuando": {"es": "2024 a 2026", "en": "2024 to 2026"}, "que": {"es": "Vicepresidente, Sociedad Científica Estudiantil (SCE)", "en": "Vice president, Student Research Society (SCE)"},
